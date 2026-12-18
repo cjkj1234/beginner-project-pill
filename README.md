@@ -141,6 +141,8 @@ data/raw/ai11-level1-project/sprint_ai_project1_data/
 
 > AI Hub `경구약제조합 5000종`의 `TL_2_조합.zip`, `TS_2_조합.zip`은 Kaggle 테스트셋 기반이라 학습에 쓰지 않았습니다.
 
+> 데이터 출처: AI Hub [경구약제 이미지 데이터](https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=576) (aihub.or.kr). 이 프로젝트는 과학기술정보통신부의 재원으로 한국지능정보사회진흥원의 지원을 받아 구축된 "경구약제 이미지 데이터"를 활용했습니다.
+
 **학습**
 
 ```bash
